@@ -291,44 +291,6 @@
 
     .ach-text { font-size: 0.95rem; color: var(--ink); }
 
-    .exp-timeline { display: flex; flex-direction: column; gap: 1.4rem; }
-
-    .exp-item {
-      display: grid;
-      grid-template-columns: 2px 1fr;
-      gap: 1.4rem;
-    }
-
-    .exp-line {
-      background: var(--rule);
-      border-radius: 2px;
-      position: relative;
-    }
-    .exp-line::before {
-      content: '';
-      position: absolute;
-      top: 6px; left: 50%;
-      transform: translateX(-50%);
-      width: 8px; height: 8px;
-      background: var(--accent);
-      border-radius: 50%;
-    }
-
-    .exp-body { padding-bottom: 0.5rem; }
-
-    .exp-body h3 {
-      font-family: var(--serif);
-      font-size: 1.1rem;
-      font-weight: 400;
-      color: var(--ink);
-      margin-bottom: 0.2rem;
-    }
-
-    .exp-body p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
@@ -375,14 +337,12 @@
     <a href="#education">Education</a>
     <a href="#projects">Projects</a>
     <a href="#achievements">Achievements</a>
-    <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
   </nav>
 </header>
 
 <main>
 
- 
   <section id="intro">
     <div class="intro-text">
       <span class="label">// Hello, world</span>
@@ -407,7 +367,6 @@
     </div>
   </section>
 
-  
   <section id="education">
     <span class="label">// Background</span>
     <h2>Education</h2>
@@ -423,7 +382,6 @@
     </div>
   </section>
 
-
   <section id="projects">
     <span class="label">// What I've built</span>
     <h2>Projects</h2>
@@ -434,31 +392,26 @@
         <p>
           Full-stack system that generates dynamic playlists tailored to user mood, preferred language, and time of day.
           Built a backend engine to parse predefined and free-text mood inputs, mapping them to contextual song clusters.
-          Integrated Spotify and YouTube APIs for real-time playlist generation, and implemented a personalization layer
+          Engineered custom media curation logic for real-time playlist generation, and implemented a personalization layer
           using preference modeling to improve recommendations over time.
         </p>
         <div class="tags">
           <span class="tag">Full Stack</span>
           <span class="tag">AI Integration</span>
-          <span class="tag">Spotify API</span>
-          <span class="tag">YouTube API</span>
           <span class="tag">Recommendation Engine</span>
         </div>
       </div>
 
       <div class="project-card">
-        <h3>Custom Number System &amp; Floating-Point Simulator</h3>
+        <h3>Automated RFP &amp; Tender Management Platform</h3>
         <p>
-          Low-level simulator for converting and representing numbers across balanced-base, fixed-point, and IEEE-style
-          floating-point formats. Implemented arithmetic operations in hexadecimal, octal, and arbitrary radix systems.
-          Designed binary-level mantissa and exponent handling with full normalization logic, and optimized bitwise
-          pathways for efficient computation.
+          Developed a comprehensive platform to streamline the discovery, tracking, and management of Request for Proposals (RFPs) and government tenders. Implemented a data extraction pipeline to aggregate tender notices, and built a dynamic dashboard for tracking deadlines, bid requirements, and document parsing. Designed a structured database schema to efficiently handle complex tender lifecycles and attachments.
         </p>
         <div class="tags">
-          <span class="tag">Core CS</span>
-          <span class="tag">Bitwise Ops</span>
-          <span class="tag">Number Theory</span>
-          <span class="tag">Low-Level Systems</span>
+          <span class="tag">Full Stack</span>
+          <span class="tag">Dashboard</span>
+          <span class="tag">Database Design</span>
+          <span class="tag">Data Parsing</span>
         </div>
       </div>
 
@@ -482,59 +435,24 @@
     </div>
   </section>
 
-
   <section id="achievements">
     <span class="label">// Milestones</span>
     <h2>Achievements</h2>
     <ul class="ach-list">
       <li>
         <span class="ach-num">01.</span>
-        <span class="ach-text">Developed multiple production-ready SwiftUI applications featuring structured state management, clean MVVM architecture, and smooth user experiences.</span>
+        <span class="ach-text">Secured admission to the highly competitive Information Technology program at NIT Jalandhar by ranking among the top percentiles in the Joint Entrance Examination (JEE) Mains.</span>
       </li>
       <li>
         <span class="ach-num">02.</span>
-        <span class="ach-text">Solved 300+ Data Structures &amp; Algorithms problems across LeetCode and Codeforces, with consistent focus on optimization, edge-case handling, and clean implementations.</span>
+        <span class="ach-text">Proactively self-taught full-stack web development and core algorithmic concepts during the first year of B.Tech, resulting in the independent creation of multiple functional projects.</span>
       </li>
       <li>
         <span class="ach-num">03.</span>
-        <span class="ach-text">Applied Euler's theorem, modular arithmetic, and combinatorial modeling to practical coding challenges, bridging pure mathematics and competitive programming.</span>
+        <span class="ach-text">Actively building a strong foundation in Data Structures and Algorithms by consistently practicing on online coding platforms to develop efficient problem-solving skills.</span>
       </li>
     </ul>
   </section>
-
-
-  <section id="experience">
-    <span class="label">// Work</span>
-    <h2>Experience</h2>
-    <div class="exp-timeline">
-
-      <div class="exp-item">
-        <div class="exp-line"></div>
-        <div class="exp-body">
-          <h3>iOS Developer Intern — SwiftUI Focus</h3>
-          <p>Designed and shipped SwiftUI features with emphasis on state architecture, animations, and seamless UX flows across multiple app iterations.</p>
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-line"></div>
-        <div class="exp-body">
-          <h3>Backend Developer Intern</h3>
-          <p>Built and maintained RESTful APIs, designed database schemas, and optimized server-side logic for scalability and reliability.</p>
-        </div>
-      </div>
-
-      <div class="exp-item">
-        <div class="exp-line"></div>
-        <div class="exp-body">
-          <h3>Algorithm Engineer / Competitive Programming Intern</h3>
-          <p>Researched and implemented optimized algorithmic solutions; contributed to internal tooling for performance analysis and code benchmarking.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
 
   <section id="skills">
     <span class="label">// Toolbox</span>
@@ -545,8 +463,8 @@
       <div class="skill-pill">Python</div>
       <div class="skill-pill">JavaScript</div>
       <div class="skill-pill">REST APIs</div>
-      <div class="skill-pill">Spotify API</div>
-      <div class="skill-pill">YouTube API</div>
+      <div class="skill-pill">Database Design</div>
+      <div class="skill-pill">Data Parsing</div>
       <div class="skill-pill">Data Structures</div>
       <div class="skill-pill">Algorithms</div>
       <div class="skill-pill">Bit Manipulation</div>
